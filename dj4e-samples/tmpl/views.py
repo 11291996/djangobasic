@@ -6,7 +6,7 @@ from django.views import View
 def simple(request):
     #render function renders the html file
     return render(request, 'tmpl/simple.html')
-#applying template language
+#applying template language -> {% %} and {{ }} are used for template language
 def guess(request) :
     context = {'zap' : '55' }
     return render(request, 'tmpl/guess.html', context)

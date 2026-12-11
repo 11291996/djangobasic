@@ -5,6 +5,6 @@
 <body>
     <p>Your guess was {{ zap }}</p>
     <p>Escaped {{ txt }}</p>
-    <p>Escaped not! {{ txt|safe }}</p>
+    <p>Escaped not! {{ txt|safe }}</p> <!--the safe filter tells Django not to escape HTML-->
 </body>
 </html>
